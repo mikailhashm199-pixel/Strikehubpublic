@@ -1,0 +1,23 @@
+local __STRIKE_HUB_WATERMARK = "STRIKE_HUB_WM_daf3ce73bf93696fbb5e"
+-- ====================== KICK ======================
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+if not game:IsLoaded() then
+game.Loaded:Wait() end
+pcall(function()
+game:GetService("Players").RespawnTime = 0 end)
+local privateBuild = false
+
+-- ==================================================
+-- ESTADO GENERAL DEL SCRIPT
+-- ==================================================
+local SharedState = {
+    SelectedPetData = nil,
+    AllAnimalsCache = nil,
+    DisableStealSpeed = nil,
+    ListNeedsRedraw = true,
+    AdminButtonCache = {},
+    StealSpeedToggleFunc = nil,
+    _ssUpdateBtn = nil,
+}
